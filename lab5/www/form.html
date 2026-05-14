@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация на курс</title>
+</head>
+<body>
+    <h2>Регистрация на онлайн-курс</h2>
+    <form action="process.php" method="POST">
+        <label>Имя: <input type="text" name="name" required></label><br>
+        <label>Возраст: <input type="number" name="age" required></label><br>
+        <label>Курс: <input type="text" name="course" required></label><br>
+        <label><input type="checkbox" name="certificate" value="1"> Сертификат нужен</label><br>
+        <p>Форма оплаты:</p>
+        <label><input type="radio" name="payment" value="card" required> Карта</label>
+        <label><input type="radio" name="payment" value="transfer"> Перевод</label>
+        <label><input type="radio" name="payment" value="cash"> Наличные</label><br>
+        <button type="submit">Отправить</button>
+    </form>
+    <a href="index.php">На главную</a>
+</body>
+</html>
